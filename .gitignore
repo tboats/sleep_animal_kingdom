@@ -1,0 +1,23 @@
+# Python virtual environments
+.venv/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+
+# IDEs and OS files
+.DS_Store
+**/.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# PARA workspace session logs, inbox, and temporary beads
+sessions/
+_inbox/
+Archive/
+**/sessions/
+**/_inbox/
+**/Archive/
+.beads/
+**/.beads/
+Resources/references/

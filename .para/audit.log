@@ -1,0 +1,4 @@
+2026-07-17T09:38:01-07:00 | SYSTEM | para init | profile=general kernel=1.9.4 | INIT
+2026-07-17T09:38:06-07:00 | SYSTEM | para install | kernel=1.9.4 | SYNC
+2026-07-17T09:38:06-07:00 | CLI | para install | kernel=1.9.4 | OK
+2026-07-17T09:38:07-07:00 | CLI | para cleanup | removed=1,freed=0K | OK

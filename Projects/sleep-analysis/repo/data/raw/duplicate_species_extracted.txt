@@ -1,0 +1,485 @@
+bjbjqPqP
+DUPLICATE SPECIES IN SLEEP DATABASE 
+ 06.26.07
+Note: All times are in hours
+Scientific Name
+Common Name
+Reference
+Saimiri sciureus
+Squirrel monkey
+Adams 
+ Barratt, 1974 
+9.888
+2.264
+7.264
+Breton et al., 1986
+3.647
+0.307
+3.34
+Kantha 
+ Suzuki, 2006
+7.8333
+Wexler 
+ Moore-Ede, 1985
+Tachyglossus aculeatus
+Spiny Anteater
+Allison et al., 1972; 
+15.696
+15.696
+16.38
+16.38
+12.732
+12.732
+Echidna
+Nicol et al., 2000
+16.56
+1.032
+15.528
+Meriones unguiculatus
+Mongolian gerbil
+Ambrosini et al., 1994
+3.0333
+0.22
+2.8167
+Kastaniotis 
+ Kaplan, 1976
+15.288
+1.6756
+13.612
+Susic 
+ Masirevic, 1986
+13.066
+1.1817
+5.9831
+Potorous apicalis
+Kangaroo rat
+Astic 
+ Royet, 1974
+10.644
+1.392
+9.252
+11.472
+2.832
+8.64
+Astic et al., 1979
+8.736
+1.248
+7.488
+10.68
+.624
+10.056
+Cercopithecus aethiops sabaeus
+Green monkey
+Balzamo et al., 1978A
+9.77(n
+3)10.198(n
+0.726(n
+3)1.197 (n
+9.044(n
+3)9.001(n
+Bert 
+ Pegram, 1969
+10.3
+0.756
+9.544
+Macaca mulatta
+Rhesus monkey
+Balzamo et al., 1998
+8.9472
+0.975
+7.9722
+Rhesus
+Bert et al., 1970A
+1.24
+6.76
+monkey
+Crowley et al., 1972
+11.8
+Rhesus monkey
+Kripke et al., 1968
+0.96
+5.44
+Rhesus monkey
+Robinson et al., 2003
+11.52
+3.12
+Rhesus monkey
+Swett, 1969
+Macaca mulatta monkey
+Weitzman et al., 1965
+5.7508
+1.0875
+4.6632
+Macaca nemestrina
+Monkey
+Batini et al., 1967
+13.968
+0.922
+13.046
+Pigtail monkey infant
+Kaemingk 
+ Reite, 1987
+8.225
+1.4275
+7.15
+8.43
+2.01
+7.845
+.845
+Pigtail monkey
+Reite et al., 1965
+7.83
+1.02
+6.81
+Monkey
+Reite et al., 1976
+9.05
+7.55
+Mus musculus
+House mice
+Baumgardner et al., 1980
+8.2464
+C57BL
+10J strain
+Richardson et al., 1985
+10.968
+1.824
+9.144
+Mouse (L.R.I. strain)
+Van Twyver, 1969
+13.152
+1.2626
+11.89
+Papio papio
+Baboon
+Bert 
+ Collomb, 1966
+0.87
+6.93
+Bert et al., 1970A
+0.776
+7.224
+Bert et al., 1975
+9.35
+1.03
+8.32
+Bert, 1970
+10.413
+0.879
+9.534
+Bert, 1973
+10.8
+1.2167
+9.5833
+Macaca radiata
+Bonnet Macaque
+Bert, 1970
+8.895
+7.895
+Bert et al., 1972
+8.931 
+1.004
+7.927
+9.335
+1.105
+8.23
+Reite 
+ Short, 1985
+8.93
+1.667
+7.267
+Mirounga angustirostris
+Northern elephant seal pup
+Castellini et al., 1994
+10.8
+Milsom et al., 1996
+13.2
+Callithrix jacchus
+Common marmoset
+Crofts et al., 2001
+9.5038
+1.6055
+7.8983
+9.5061
+1.468
+8.0831
+9.5044
+1.7738
+7.7606
+Kantha 
+ Suzuki, 2006
+12.383
+Phodopus sungorus
+Djungarian hamster
+Deboer 
+ Tobler, 1996
+14.52
+2.136
+12.384
+Deboer et al., 1994
+14.208
+2.184
+12.024
+Deboer et al., 2000
+14.352
+1.86
+12.492
+Palchykova et al., 2002
+3.144
+0.486
+2.658
+Eutamias sibiricus
+Siberian chipmunk or Burunduk
+Dijk 
+ Daan, 1989
+12.672
+2.904
+9.768
+Siberian chipmunk
+Sato 
+ Kawamura, 1984
+9.2712
+2.472
+6.7992
+Octodon degus
+Hystricomorph rodent
+Fischer et al., 1980
+6.96
+5.04
+6.12
+6.24
+South American hystricomorph rodent
+Kas 
+ Edgar, 1998
+9.024
+0.816
+8.208
+Degu
+Mendelson, 1982
+6.9134
+0.5167
+6.3983
+Delphinapterus leucas
+Beluga whale
+Flanigan, 1974B
+White whale
+Lyamin et al., 2002A
+10.32
+10.32
+Beluga whale
+Lyamin et al., 2002B
+9.338
+.049
+9.289
+Beluga whale
+Lyamin et al., 2004
+10.32
+3.3024
+7.0176
+Erinaceus europaeus
+Hedgehog
+Fourre et al., 1974 
+17.643
+3.6177
+14.025
+Snyder et al., 1971
+14.16
+3.964
+10.195
+Erinaceus europaenus L.
+Toutain 
+ Ruckebusch, 1975
+10.08
+2.88
+Rattus norvegicus
+Wistar derived rat
+Hofer, 1976
+1.43
+Rat (Long Evans strain)
+Van Twyver, 1969
+13.248
+2.5834
+10.665
+Giraffa camelopardalis
+Giraffe
+Immelman 
+ Gebbing, 1962
+Tobler 
+ Schwierin, 1996
+4.4928
+.984
+3.5008
+3.936
+.336
+Mustela putorius furo
+Ferret
+Jha et al., 2006
+15.266
+4.7532
+10.513
+15.42
+4.8744
+10.546
+15.113
+4.632
+10.481
+Marks 
+ Shaffery, 1996
+14.496
+5.856
+8.64
+Dicrostonyx torquatus
+Arctic lemming
+Karmanova et al., 1979
+15.192
+3.1903
+12.002
+Sazanov, 1981
+3.8056
+3.2056
+Callorhinus ursinus
+ Northern fur seal
+Lyamin et al., 1986
+7.3042
+0.8688
+6.4354
+Lyamin, 1987
+11.268
+1.392
+9.876
+Mukhametov et al., 1984B
+8.712
+1.644
+7.068
+Mukhametov et al., 1985
+7.272
+1.68
+5.592
+Pagophylus groenlandica or Pagophilus groenlandica
+Harp Seal
+Lyamin et al., 1989
+8.184
+1.776
+6.408
+10.608
+1.92
+8.688
+Lyamin, 1993
+5.268
+.066
+4.608
+5.928
+.768
+5.16
+6.54
+.852
+2.516
+Otaria byronia
+Southern Sea Lion
+Lyamin et al., 2002C
+5.928
+2.328
+Lyamin et al., 1994
+5.928
+2.328
+Tursiops truncatus
+Bottlenose dolphin
+Lyamin et al., 2004
+12.0
+2.52
+9.48
+Black sea dolphin
+Mukhematov 
+ Supin, 1975
+10.4
+Bottlenose dolphin
+Mukhematov et al., 1977
+10.368
+Cavia porcellus
+Guinea pig
+Pellet 
+ Beraud, 1967
+6.816
+.936
+5.88
+Tobler et al., 1993
+7.73
+6.43
+Dasypus novemcinctus
+Armadillo
+Prudom 
+ Klemm, 1973
+18.48
+2.8089
+15.671
+Van Twyver 
+ Allison, 1974
+17.4
+3.13
+14.26
+Didelphis marsupialis
+Opossum
+Snyder et al., 1971
+16.56
+4.14
+12.42
+Van Twyver 
+ Allison, 1970
+19.392
+5.643
+13.749
+Spermophilus citellus
+European ground squirrel
+Strijkstra 
+ Daan, 1997
+5.816
+.672
+5.144
+Strijkstra 
+ Daan, 1998
+6.44
+.912
+5.528
+Mesocricetus auratus
+hamster
+Van Twyver, 1969
+14.424
+3.3752
+11.049
+Syrian hamster
+Tobler 
+ Jaggi, 1987
+15.528
+3.6465
+11.881
+ I couldn
+t find a paper with the spelling Erinaceus europaenus
+
+hgY6
+hgY6
+hgY6
+kd2
+kd(6
+kd,8
+kd89
+kdD:
+kdP;
+kdzA
+kd Y
+kd,Z
+kdT_
+kdXa
+kd_b
+kdfc
+kdmd
+kdte
+DUPLICATE SPECIES IN SLEEP DATABASE 
+Erica Harris
+Normal.dot
+Microsoft Office Word
+BOSTON UNIVERSITY
+DUPLICATE SPECIES IN SLEEP DATABASE 
+Title
+Microsoft Office Word Document
+MSWordDoc
+Word.Document.8
